@@ -13,7 +13,7 @@ package org.openmuc.jeebus.usecase.powerlimitation.controllablesystem.demo;
 
 import org.openmuc.jeebus.ship.api.ConfigBuilder;
 import org.openmuc.jeebus.ship.api.cert.KeyStoreCertificateStorage;
-import org.openmuc.jeebus.ship.node.ShipConfig;
+import org.openmuc.jeebus.ship.api.ShipConfig;
 import org.openmuc.jeebus.shipspine.ShipCommunication;
 import org.openmuc.jeebus.spine.api.Device;
 import org.openmuc.jeebus.spine.utils.datatypes.ScaledNumberWrapper;
