@@ -49,3 +49,6 @@ bin/
 
 # java keystores
 *.jks
+
+# IntelliJ
+out/
